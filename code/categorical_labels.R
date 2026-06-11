@@ -1,0 +1,25 @@
+
+labels <- list(
+  parental_education_level = c("I don't know / Don’t see / Don’t have a father/mother" = 1,
+                               "Never studied" = 2,
+                               "Basic/primary studies" = 3,
+                               "Secondary studies" = 4,
+                               "(Applied) university studies or higher" = 5),
+  educational_network = c("Privately run but publicly funded education" = 1,
+                          "Community education" = 2,
+                          "Officially funded education" = 3),
+  education_type = c("A-type" = 1,
+                     "B-type" = 2,
+                     "General secondary education" = 3,
+                     "Art secondary education" = 4,
+                     "Technical secondary education" = 5,
+                     "Vocational secondary education" = 6,
+                     "Primary education" = 7),
+  gender = c("Boy" = 1,
+             "Girl" = 2,
+             "I would rather not say" = 3,
+             "Other" = 4),
+  parental_employment = c("Missing or unknown" = 1,
+                          "Unemployed" = 2,
+                          "Employed"= 3)
+)
